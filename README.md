@@ -1,4 +1,7 @@
 # Splits
+
+[![CI](https://github.com/galaskarov9/Splits/actions/workflows/ci.yml/badge.svg)](https://github.com/galaskarov9/Splits/actions/workflows/ci.yml)
+
 A fitness tracking program
 
 ## Getting started
