@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Garmin data (personal, never commit)
+data/
+*.fit
+
+# Personal Claude Code config and secrets (never commit)
+.claude.json
+.claude/
+.env
+.env.*
+*.env
+!.env.example
