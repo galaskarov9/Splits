@@ -225,6 +225,9 @@ __marimo__/
 # Garmin data (personal, never commit)
 data/
 *.fit
+*.gpx
+*.tcx
+*.zip
 
 # Personal Claude Code config and secrets (never commit)
 .claude.json
