@@ -11,3 +11,7 @@ repos:
       - id: mypy
         files: ^backend/
         additional_dependencies: [fastapi, httpx, pytest]
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.0
+    hooks:
+      - id: gitleaks
